@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Runtime Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h2 class="logo">TimeComplexity calculator</h2>
+    <nav>
+        <a href="#">FAQ</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blog</a>
+        <button class="signin">Sign in</button>
+    </nav>
+</header>
+
+<h1 class="title">Runtime Calculator</h1>
+
+<div class="button-box">
+    <button onclick="loadExample('even')">evenOdd()</button>
+    <button onclick="loadExample('max')">maxSubArray()</button>
+    <button onclick="loadExample('binary')">binarySearch()</button>
+    <button onclick="loadExample('merge')">mergeSort()</button>
+    <button onclick="loadExample('bubble')">bubbleSort()</button>
+    <button onclick="loadExample('three')">threeSum()</button>
+</div>
+
+<textarea id="codeInput" placeholder="Write or paste your code here..."></textarea>
+
+<button class="calc" onclick="calculateComplexity()">Calculate Runtime</button>
+
+<p id="result"></p>
+
+<script src="script.js"></script>
+
+<audio id="boomSound" src="https://www.myinstants.com/media/sounds/explosion.mp3"></audio>
+<div id="progressBar"><div id="progressFill"></div></div>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+
+</body>
+</html>
